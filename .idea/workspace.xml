@@ -2,9 +2,7 @@
 <project version="4">
   <component name="ChangeListManager">
     <list default="true" id="50bcf9eb-c5ec-47b9-8183-771abc630492" name="Default Changelist" comment="">
-      <change beforePath="$PROJECT_DIR$/images/requirement_specification/login.png" beforeDir="false" afterPath="$PROJECT_DIR$/images/requirement_specification/login.png" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/images/requirement_specification/usecase.png" beforeDir="false" afterPath="$PROJECT_DIR$/images/requirement_specification/usecase.png" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/需求分析规约.md" beforeDir="false" afterPath="$PROJECT_DIR$/需求分析规约.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
     </list>
     <option name="EXCLUDED_CONVERTED_TO_IGNORED" value="true" />
     <option name="SHOW_DIALOG" value="false" />
@@ -16,11 +14,12 @@
     <session id="-831638419">
       <usages-collector id="statistics.lifecycle.project">
         <counts>
-          <entry key="project.closed" value="3" />
+          <entry key="project.closed" value="4" />
           <entry key="project.open.time.12" value="1" />
+          <entry key="project.open.time.13" value="1" />
           <entry key="project.open.time.14" value="1" />
           <entry key="project.open.time.5" value="1" />
-          <entry key="project.opened" value="3" />
+          <entry key="project.opened" value="4" />
         </counts>
       </usages-collector>
       <usages-collector id="statistics.file.extensions.open">
@@ -84,9 +83,9 @@
       <file pinned="false" current-in-tab="true">
         <entry file="file://$PROJECT_DIR$/需求分析规约.md">
           <provider selected="true" editor-type-id="split-provider[text-editor;markdown-preview-editor]">
-            <state split_layout="SECOND">
-              <first_editor relative-caret-position="288">
-                <caret line="1523" column="86" selection-start-line="1523" selection-start-column="86" selection-end-line="1523" selection-end-column="86" />
+            <state split_layout="SPLIT">
+              <first_editor relative-caret-position="155">
+                <caret line="1543" lean-forward="true" selection-start-line="1543" selection-end-line="1543" />
               </first_editor>
               <second_editor />
             </state>
@@ -114,7 +113,7 @@
   <component name="ProjectFrameBounds" extendedState="6">
     <option name="x" value="-207" />
     <option name="y" value="81" />
-    <option name="width" value="1946" />
+    <option name="width" value="1947" />
     <option name="height" value="1032" />
   </component>
   <component name="ProjectView">
@@ -181,11 +180,12 @@
       <workItem from="1543996378161" duration="4099000" />
       <workItem from="1544182394833" duration="3916000" />
       <workItem from="1544188548574" duration="2492000" />
+      <workItem from="1544192358753" duration="27000" />
     </task>
     <servers />
   </component>
   <component name="TimeTrackingManager">
-    <option name="totallyTimeSpent" value="10507000" />
+    <option name="totallyTimeSpent" value="10534000" />
   </component>
   <component name="ToolWindowManager">
     <frame x="-7" y="-7" width="1295" height="695" extended-state="6" />
@@ -258,9 +258,9 @@
     </entry>
     <entry file="file://$PROJECT_DIR$/需求分析规约.md">
       <provider selected="true" editor-type-id="split-provider[text-editor;markdown-preview-editor]">
-        <state split_layout="SECOND">
-          <first_editor relative-caret-position="288">
-            <caret line="1523" column="86" selection-start-line="1523" selection-start-column="86" selection-end-line="1523" selection-end-column="86" />
+        <state split_layout="SPLIT">
+          <first_editor relative-caret-position="155">
+            <caret line="1543" lean-forward="true" selection-start-line="1543" selection-end-line="1543" />
           </first_editor>
           <second_editor />
         </state>
