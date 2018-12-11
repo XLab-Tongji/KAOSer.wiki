@@ -1,9 +1,13 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project version="4">
   <component name="ChangeListManager">
+<<<<<<< HEAD
     <list default="true" id="50bcf9eb-c5ec-47b9-8183-771abc630492" name="Default Changelist" comment="">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
     </list>
+=======
+    <list default="true" id="50bcf9eb-c5ec-47b9-8183-771abc630492" name="Default Changelist" comment="" />
+>>>>>>> origin/master
     <option name="EXCLUDED_CONVERTED_TO_IGNORED" value="true" />
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -14,12 +18,12 @@
     <session id="-831638419">
       <usages-collector id="statistics.lifecycle.project">
         <counts>
-          <entry key="project.closed" value="5" />
-          <entry key="project.open.time.12" value="1" />
+          <entry key="project.closed" value="6" />
+          <entry key="project.open.time.12" value="2" />
           <entry key="project.open.time.13" value="2" />
           <entry key="project.open.time.14" value="1" />
           <entry key="project.open.time.5" value="1" />
-          <entry key="project.opened" value="5" />
+          <entry key="project.opened" value="6" />
         </counts>
       </usages-collector>
       <usages-collector id="statistics.file.extensions.open">
@@ -145,6 +149,7 @@
     <navigator proportions="" version="1">
       <foldersAlwaysOnTop value="true" />
     </navigator>
+<<<<<<< HEAD
     <panes>
       <pane id="ProjectPane">
         <subPane>
@@ -165,12 +170,15 @@
       <pane id="PackagesPane" />
       <pane id="Scope" />
     </panes>
+=======
+    <panes />
+>>>>>>> origin/master
   </component>
   <component name="PropertiesComponent">
     <property name="WebServerToolWindowFactoryState" value="false" />
     <property name="aspect.path.notification.shown" value="true" />
     <property name="com.android.tools.idea.instantapp.provision.ProvisionBeforeRunTaskProvider.myTimeStamp" value="1544000242364" />
-    <property name="last_opened_file_path" value="D:/KAOS-manager" />
+    <property name="last_opened_file_path" value="D:/Gitkaosserv/KAOS-service" />
     <property name="nodejs_interpreter_path.stuck_in_default_project" value="undefined stuck path" />
     <property name="nodejs_npm_path_reset_for_default_project" value="true" />
   </component>
@@ -201,10 +209,14 @@
       <workItem from="1544188548574" duration="2492000" />
       <workItem from="1544192358753" duration="27000" />
       <workItem from="1544193690010" duration="215000" />
+<<<<<<< HEAD
       <workItem from="1544270553677" duration="12000" />
       <workItem from="1544321736974" duration="1180000" />
       <workItem from="1544324259380" duration="88000" />
       <workItem from="1544494575002" duration="6000" />
+=======
+      <workItem from="1544282896804" duration="38000" />
+>>>>>>> origin/master
     </task>
     <task id="LOCAL-00001" summary="modify">
       <created>1544324300067</created>
@@ -217,7 +229,11 @@
     <servers />
   </component>
   <component name="TimeTrackingManager">
+<<<<<<< HEAD
     <option name="totallyTimeSpent" value="12035000" />
+=======
+    <option name="totallyTimeSpent" value="10787000" />
+>>>>>>> origin/master
   </component>
   <component name="ToolWindowManager">
     <frame x="-7" y="-7" width="1550" height="838" extended-state="6" />
