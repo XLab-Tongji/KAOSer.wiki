@@ -10,8 +10,13 @@
 
  - [KAOSer画图端部署][4]
 
+## 学习文档
+ - [KAOS学习笔记1][5]
+
 [1]: https://github.com/XLab-Tongji/KAOSer/wiki/%E9%9C%80%E6%B1%82%E5%88%86%E6%9E%90%E8%A7%84%E7%BA%A6
 [2]: https://github.com/XLab-Tongji/KAOSer/wiki/%E6%A6%82%E8%A6%81%E8%AE%BE%E8%AE%A1%E8%A7%84%E7%BA%A6
 [3]: https://github.com/XLab-Tongji/KAOSer/wiki/%E8%AF%A6%E7%BB%86%E8%AE%BE%E8%AE%A1%E8%A7%84%E7%BA%A6
 [4]: https://github.com/XLab-Tongji/KAOSer/wiki/KAOSer画图端部署
+[5]: https://github.com/XLab-Tongji/KAOSer/wiki/KAOS学习笔记1
+
 
