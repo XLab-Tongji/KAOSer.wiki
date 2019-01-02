@@ -9,6 +9,8 @@
 ## 项目部署
 
  - [KAOSer画图端部署][4]
+ - [KAOS-management管理端部署][6]
+ - [KAOS-service后端部署][7]
 
 ## 学习文档
  - [KAOS学习笔记1][5]
@@ -18,5 +20,7 @@
 [3]: https://github.com/XLab-Tongji/KAOSer/wiki/%E8%AF%A6%E7%BB%86%E8%AE%BE%E8%AE%A1%E8%A7%84%E7%BA%A6
 [4]: https://github.com/XLab-Tongji/KAOSer/wiki/KAOSer画图端部署
 [5]: https://github.com/XLab-Tongji/KAOSer/wiki/KAOS学习笔记1
+[6]: https://github.com/XLab-Tongji/KAOSer/wiki/KAOS-management管理端部署
+[7]: https://github.com/XLab-Tongji/KAOSer/wiki/KAOS-service后端部署
 
 
