@@ -1,8 +1,7 @@
-# git
+﻿# git
 Git是目前世界上最先进的分布式版本控制系统
 
 ## 安装git
----
 官网下载，默认安装后，打开Git Bash，在命令行输入
 $ git config --global user.name "Your Name"
 $ git config --global user.email "email@example.com"
@@ -10,7 +9,6 @@ $ git config --global user.email "email@example.com"
 注意git config命令的--global参数，用了这个参数，表示你这台机器上所有的Git仓库都会使用这个配置，当然也可以对某个仓库指定不同的用户名和Email地址。
 
 ## 创建版本库
----
 版本库又称仓库，repository.
 mkdir 版本库名
 cd 创建好的版本库名
@@ -34,7 +32,6 @@ $ git add file2.txt file3.txt
 $ git commit -m "add 3 files."
 
 ## 版本回退
---- 
 git status 掌握仓库当前状态
 git diff 查看具体修改的内容
 git log 可以查看提交历史，以便确定要回退到哪个版本
@@ -43,7 +40,6 @@ git reset --hard commit_id 允许我们在版本的历史之间穿梭
 git reset --hard HEAD^ 回退到上一个版本，HEAD^^表示上上一个版本，HEAD~100表示第前一百个版本
 
 ## 工作区与暂存区
----
  
 工作区（Working Directory）就是你在电脑里能看到的目录。
 版本库（Repository）工作区有一个隐藏目录.git，这个是Git的版本库。
@@ -59,7 +55,6 @@ git reset --hard HEAD^ 回退到上一个版本，HEAD^^表示上上一个版本
 
 
 ## 撤销修改
----
  
 >场景1：当你改乱了工作区某个文件的内容，想直接丢弃工作区的修改时，用命令git checkout -- file。
 
@@ -77,7 +72,6 @@ git reset --hard HEAD^ 回退到上一个版本，HEAD^^表示上上一个版本
 
 
 ## 删除文件
----
  
 手动删除文件或者输入命令rm <file>。
 - 情况1：确定要从版本库中删除该文件，那就用命令git rm删掉，并且git commit。
@@ -86,7 +80,6 @@ git reset --hard HEAD^ 回退到上一个版本，HEAD^^表示上上一个版本
 一次提交后修改的内容。
 
 ## 远程仓库
----
  
 本地仓库Git与GitHub仓库之间的传输是通过SSH加密的，所以第一步需要创建SSH Key，先在主目录看有没有.ssh目录，里面有没有id_rsa和id_rsa.pub两个文件。如果没有需要创建：
 $ ssh-keygen -t rsa -C "youremail@example.com"
@@ -100,7 +93,6 @@ master第一次推送master分支的所有内容；此后，每次本地提交�
 
 
 ## 最新修改
----
 要克隆一个仓库，首先必须知道仓库的地址，然后使用git clone命令克隆。Git支持多种协议，包括https，但通过ssh支持的原生git协议速度最快。
 
 - 例如:$ git clone git@github.com:michaelliao/gitskills.git
@@ -108,7 +100,6 @@ master第一次推送master分支的所有内容；此后，每次本地提交�
 
 
 ## 分支管理
----
 master指向最新的提交，HEAD指向master以确定当前分支。当新建一个分支dev后，指向master相同的提交，HEAD指向dev。然后对工作区的修改和提交都是针对dev分支了，即dev指针向前移动而master指针不变。合并时直接把master指向dev的当前提交(Fast-forward)。删除dev分支就是把dev指针给删掉。
 
 - 查看分支：git branch
@@ -148,7 +139,6 @@ git branch --set-upstream-to <branch-name> origin/<branch-name>。
 
 
 ## 标签管理
----
 标签是与commit挂钩的。
 - 命令git tag <tagname>用于新建一个标签，默认为HEAD，也可以指定一个commit id；例：$ git tag v0.9 f52c633
 - 命令git tag -a <tagname> -m "blabla"可以指定标签信息；例：$ git tag -a v0.1 -m "version 0.1 released" 1094adb

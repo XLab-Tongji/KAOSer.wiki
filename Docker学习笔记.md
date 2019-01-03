@@ -1,6 +1,5 @@
-# Docker
+﻿# Docker
 ## 1.
----
 - 查找已存的镜像：docker search <name>  
 - 后台运行：docker run -d <name>  
 - 指定版本：docker run -d redis:latest  
@@ -15,7 +14,6 @@
 pwd为当前目录   ： docker run -d --name redisMapped -v "$PWD/data":/data redis
 如果不指定-d，容器将在前台运行，若想与bash shell交互，可用-it:  docker run ubuntu ps docker run -it ubuntu bash
 ## 2.
----
 - 创建构建映像的Dockerfile:
 FROM nginx:alpine
 COPY . /usr/share/nginx/html
@@ -23,7 +21,6 @@ COPY . /usr/share/nginx/html
 构建镜像：docker build -t webserver-image:v1
          webserver-image为名字，v1为标签
 ## 3.
----
 Docker镜像是基于Dockerfile构建的。 Dockerfile定义了在配置应用程序并准备作为容器运行的情况下创建Docker镜像所需的所有步骤。  
 定义基本映像后(FROM...)，我们需要运行各种命令来配置映像。有许多命令可以帮助解决这个问题，主要的命令有两个是COPY和RUN：
 - RUN <command>允许您像在命令提示符下那样执行任何命令，例如安装不同的应用程序包或运行构建命令。 RUN的结果将保留在映像中，因此不要在磁盘上留下任何不必要的或临时的文件，因为这些文件将包含在映像中。
@@ -36,11 +33,9 @@ Dockerfile中的CMD行定义了在启动容器时运行的默认命令：CMD ["n
 编写Dockerfile后，需要使用docker build将其转换为图像。 build命令接收包含Dockerfile的目录，执行步骤并将映像存储在本地Docker Engine中:docker build -t my-nginx-image:latest .
 启动新构建的镜像实例并绑定端口：docker run -d -p 80:80 <image-id|friendly-tag-name
 ## 4.
----
 WORKDIR <directory>定义一个工作目录，以确保所有将来的命令都是从相对于我们的应用程序的目录执行的。
 安装所需的依赖，需要在Dockerfile里增加以下两行：
 - COPY package.json /src/app/package.json
 - RUN npm install
 ## 5.
----
 应用程序指定命令已经以ONBUILD为前缀。结果是我们可以构建此镜像，但在将构建的镜像用作基本镜像之前，不会执行特定于应用程序的命令。 然后它们将作为基本镜像构建的一部分执行。OnBuild映像的创建优势在于我们的Dockerfile现在变得更加简单，并且可以在多个项目中轻松重用，而无需重新运行相同的步骤来缩短构建时间。
