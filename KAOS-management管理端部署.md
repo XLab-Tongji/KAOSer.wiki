@@ -16,4 +16,4 @@
 ## 项目部署在docker
 1. 打包成镜像：sudo docker build -t kaos-management .
 2. 运行： docker run -d -p 8091:8091 --name kaos/management kaos-management
-3. 在浏览器中输入https://localhost:8091/views/home/list.html访问项目
+3. 在浏览器中输入https://localhost:8091/views/home/list.html
