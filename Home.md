@@ -1,4 +1,4 @@
-# 欢迎使用KAOSer wiki!
+# KAOSer
 
 ## 规约文档
 
